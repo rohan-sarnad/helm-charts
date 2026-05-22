@@ -6,7 +6,7 @@ dependencies:
   version: 1.403.0
 - name: iacm-manager
   repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
-  version: 1.157.0
+  version: 1.160.0
 description: Helm chart for Harness IACM
 name: iacm
 type: application
