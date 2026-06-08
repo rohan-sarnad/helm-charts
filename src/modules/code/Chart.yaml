@@ -16,7 +16,7 @@ dependencies:
 - condition: global.code.enabled
   name: code-search
   repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
-  version: 1.86.0
+  version: 1.89.1
 description: A Helm chart for Harness CODE
 name: code
 type: application
