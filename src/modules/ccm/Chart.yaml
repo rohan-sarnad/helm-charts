@@ -18,10 +18,10 @@ dependencies:
   version: 1.90.10
 - name: ng-ce-ui
   repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
-  version: 1.88.1
+  version: 1.88.3
 - name: ce-nextgen
   repository: oci://us-west1-docker.pkg.dev/gcr-prod/harness-helm-artifacts
-  version: 1.92.4
+  version: 1.92.5
 description: A Helm chart for Harness Cloud Cost Management (CCM) module
 name: ccm
 type: application
